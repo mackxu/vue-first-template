@@ -13,6 +13,14 @@ export const routes: RouteRecordRaw[] = [
     path: '/hello-world2',
     component: () => import('@/components/HelloWorld.vue'),
   },
+  {
+    path: '/title-text',
+    component: () => import('@/views/TitleText.vue'),
+  },
+  {
+    path: '/title-clean',
+    component: () => import('@/views/TextClean.vue'),
+  },
 ];
 
 export const navs = routes.slice(1);
